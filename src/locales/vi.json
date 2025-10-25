@@ -1,0 +1,82 @@
+{
+  "home": {
+    "schedule": "Lịch học",
+    "results": "Kết quả học tập",
+    "tuition": "Học phí",
+    "lessons": "Bài học",
+    "academy": "Học viện"
+  },
+  "settings": {
+    "title": "Cài đặt",
+    "language": "Ngôn ngữ",
+    "currentLanguage": "Hiện tại: Tiếng Việt",
+    "switchToVietnamese": "Chuyển sang Tiếng Việt",
+    "switchToEnglish": "Chuyển sang Tiếng Anh"
+  },
+  "lessonSelection": {
+    "title": "Chọn bài học",
+    "empty": "Hiện không có bài học nào."
+  },
+  "lesson": {
+    "reading": "Đọc",
+    "listening": "Nghe",
+    "writing": "Viết",
+    "readingTitle": "Phần Đọc:",
+    "comprehension": "Đọc hiểu:",
+    "correct": "Đúng!",
+    "incorrect": "Sai",
+    "correctAnswer": "Đáp án đúng",
+    "listeningTitle": "Phần Nghe:",
+    "listeningPrompt": "Nghe đoạn hội thoại và trả lời câu hỏi bên dưới.",
+    "playAudio": "Phát âm thanh",
+    "pauseAudio": "Tạm dừng",
+    "writingTitle": "Phần Viết:",
+    "writingPrompt": "Viết 3 câu đặt món ăn và đồ uống yêu thích của bạn bằng tiếng Pháp.",
+    "writingPlaceholder": "Nhập câu trả lời của bạn vào đây...",
+    "submitWriting": "Nộp bài",
+    "defaultTitle": "Bài học"
+  },
+  "notifications": {
+      "title": "Thông báo",
+      "empty": "Không có thông báo mới."
+  },
+  "schedule": {
+      "title": "Lịch học của tôi",
+      "empty": "Không có lớp học nào được lên lịch hôm nay.",
+      "emptySub": "Tận hưởng thời gian rảnh rỗi!"
+  },
+  "results": {
+      "title": "Kết quả học tập của tôi",
+      "empty": "Chưa có kết quả nào được ghi nhận cho khóa học này."
+  },
+  "tuition": {
+      "title": "Học phí & Thanh toán",
+      "selectCharges": "Chọn khoản phí cần thanh toán",
+      "emptyCharges": "Không có khoản phí nào cần thanh toán.",
+      "totalSelected": "Tổng cộng đã chọn:",
+      "paySelected": "Thanh toán các mục đã chọn",
+      "history": "Lịch sử thanh toán",
+      "emptyHistory": "Không có lịch sử giao dịch.",
+      "paidUp": "✅ Đã thanh toán tất cả!"
+  },
+  "payment": {
+      "selectBankTitle": "Chọn ngân hàng của bạn",
+      "amountToPay": "Số tiền cần thanh toán:",
+      "paymentInfoTitle": "Thông tin thanh toán",
+      "paymentInstruction": "Quét mã QR bên dưới hoặc sử dụng thông tin chi tiết để hoàn tất thanh toán qua {bankName}.",
+      "amountLabel": "Số tiền:",
+      "qrCaption": "Quét bằng ứng dụng ngân hàng",
+      "accountNumber": "Số tài khoản:",
+      "accountName": "Tên tài khoản:",
+      "memo": "Nội dung/Tham chiếu:",
+      "confirmPayment": "Tôi đã hoàn tất thanh toán",
+      "successTitle": "Thanh toán thành công!",
+      "successMessage": "Thanh toán của bạn đã được xử lý. Xin cảm ơn!",
+      "backHome": "Về trang chủ",
+      "skip": "Bỏ qua"
+  },
+  "common": {
+    "loading": "Đang tải...",
+    "back": "Quay lại"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "home": {
+    "schedule": "Schedule",
+    "results": "Learning Results",
+    "tuition": "Tuition",
+    "lessons": "Lessons",
+    "academy": "Academy"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "currentLanguage": "Current: English",
+    "switchToVietnamese": "Switch to Vietnamese",
+    "switchToEnglish": "Switch to English"
+  },
+  "lessonSelection": {
+    "title": "Select a Lesson",
+    "empty": "No lessons available right now."
+  },
+  "lesson": {
+    "reading": "Reading",
+    "listening": "Listening",
+    "writing": "Writing",
+    "readingTitle": "Reading:",
+    "comprehension": "Comprehension:",
+    "correct": "Correct!",
+    "incorrect": "Incorrect",
+    "correctAnswer": "Correct",
+    "listeningTitle": "Listening:",
+    "listeningPrompt": "Listen to the dialogue and answer the questions below.",
+    "playAudio": "Play Audio",
+    "pauseAudio": "Pause Audio",
+    "writingTitle": "Writing:",
+    "writingPrompt": "Write 3 sentences ordering your favorite meal and drink in French.",
+    "writingPlaceholder": "Type your response here...",
+    "submitWriting": "Submit Writing",
+    "defaultTitle": "Lesson"
+  },
+  "notifications": {
+      "title": "Notifications",
+      "empty": "No new notifications."
+  },
+  "schedule": {
+      "title": "My Schedule",
+      "empty": "No classes scheduled for today.",
+      "emptySub": "Enjoy your free time!"
+  },
+  "results": {
+      "title": "My Learning Results",
+      "empty": "No results recorded for this course yet."
+  },
+  "tuition": {
+      "title": "Tuition & Payments",
+      "selectCharges": "Select Charges to Pay",
+      "emptyCharges": "No outstanding charges.",
+      "totalSelected": "Total Selected:",
+      "paySelected": "Pay Selected Items",
+      "history": "Payment History",
+      "emptyHistory": "No transaction history available.",
+      "paidUp": "✅ All paid up!"
+  },
+  "payment": {
+      "selectBankTitle": "Select Your Bank",
+      "amountToPay": "Amount to Pay:",
+      "paymentInfoTitle": "Payment Information",
+      "paymentInstruction": "Scan the QR code below or use the details to complete your payment via {bankName}.",
+      "amountLabel": "Amount:",
+      "qrCaption": "Scan with your banking app",
+      "accountNumber": "Account Number:",
+      "accountName": "Account Name:",
+      "memo": "Memo/Reference:",
+      "confirmPayment": "I Have Completed Payment",
+      "successTitle": "Payment Successful!",
+      "successMessage": "Your payment has been processed. Thank you!",
+      "backHome": "Back to Home",
+      "skip": "Skip"
+  },
+  "common": {
+    "loading": "Loading...",
+    "back": "Back"
+  }
+}
